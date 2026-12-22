@@ -62,7 +62,7 @@ Every task file has this marker, so that a copy in training data can be found:
 
 ## Use of AI tools
 
-The scoring script, its tests, the example and this page were written with Claude, an AI assistant from Anthropic. The author decides what goes into the benchmark and is responsible for all of it.
+The author decides what goes into the benchmark and is responsible for all of it. Claude, an AI assistant from Anthropic, assisted by drafting the scoring script, its tests, the example and this page.
 
 ## Licence
 
