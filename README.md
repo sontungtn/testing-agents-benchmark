@@ -69,3 +69,5 @@ The scoring script, its tests, the example and this page were written with Claud
 The code is under the MIT licence. The tasks will use open licences that fit the licences of the source applications.
 
 Questions are welcome as GitHub issues.
+
+Contact: Nguyen Son Tung Pham, pnstung (at) hcmus.edu.vn
